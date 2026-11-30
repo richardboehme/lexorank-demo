@@ -1,6 +1,6 @@
 GIT
   remote: https://github.com/rubycdp/cuprite.git
-  revision: 3d1b5be5ddd4e45738920d5017e07b7c16461d4b
+  revision: 6d7644f037bf06283b60691da87b156505180e37
   branch: main
   specs:
     cuprite (0.21)
@@ -215,7 +215,7 @@ GEM
       reline (>= 0.6.0)
     pry-rails (0.3.11)
       pry (>= 0.13.0)
-    public_suffix (7.0.5)
+    public_suffix (7.1.0)
     puma (8.1.3)
       nio4r (~> 2.0)
     racc (1.8.1)
@@ -347,7 +347,7 @@ GEM
       actionview (>= 8.0.0)
       bindex (>= 0.4.0)
       railties (>= 8.0.0)
-    websocket-driver (0.9.0)
+    websocket-driver (0.9.1)
       base64
       websocket-extensions (>= 0.2.0)
     websocket-extensions (0.3.0)
